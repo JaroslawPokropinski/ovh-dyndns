@@ -1,0 +1,13 @@
+# ovhdyndns
+version: "3"
+services:
+  ovhdyndns:
+    build: .
+    container_name: ovhdyndns
+    restart: unless-stopped
+    volumes:
+      - ./config/:/config
+    environment:
+      - APP_KEY=
+      - APP_SECRET=
+      - CONSUMER_KEY=
